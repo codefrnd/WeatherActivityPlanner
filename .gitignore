@@ -1,0 +1,70 @@
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Local SDK configuration
+local.properties
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Kotlin
+.kotlin/
+
+# Build and profiling
+*.hprof
+*.prof
+*.trace
+lint-results*.html
+lint-results*.xml
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Firebase / Google service credentials
+google-services.json
+
+# Android Studio deployment
+deploymentTargetDropDown.xml
+
+# Test and coverage outputs
+coverage/
+jacoco/
